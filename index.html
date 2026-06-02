@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Akshay Raj — Aspiring Software Engineer. Code. Calculate. Compete. C++, Python, DSA, Web Development.">
+<meta name="author" content="Akshay Raj">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:title" content="Akshay Raj — Code. Calculate. Compete.">
+<meta property="og:description" content="Incoming B.Tech student focused on web development, DSA, C++ and Python.">
+<meta property="og:type" content="website">
+<title>Akshay Raj — Code. Calculate. Compete.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══ LOADER ══ -->
+<div id="loader">
+  <div class="ld-logo">AR<span>_</span></div>
+  <div class="ld-bar-wrap"><div class="ld-bar" id="ldBar"></div></div>
+  <div class="ld-status" id="ldStatus">INITIALIZING</div>
+  <div class="ld-pct" id="ldPct">0%</div>
+</div>
+
+<!-- ══ CUSTOM CURSOR ══ -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- ══ FX OVERLAYS ══ -->
+<div class="grain"></div>
+<div class="grid-bg"></div>
+
+<!-- ══ SCROLL PROGRESS ══ -->
+<div id="scroll-progress"></div>
+
+<!-- ══ NAV ══ -->
+<header id="nav">
+  <a href="#home" class="nav-brand">AKSHAY<span>RAJ</span><i class="brand-cursor">_</i></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#building">Building</a>
+    <a href="#profiles">Profiles</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+<!-- ══ HERO ══ -->
+<section id="home" class="hero">
+  <div class="hero-orb"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-status">
+        <span class="status-dot"></span> AVAILABLE FOR COLLABORATION
+      </div>
+      <p class="hero-pre">Hi, I'm</p>
+      <h1 class="hero-name">AKSHAY<br><span class="outline">RAJ</span></h1>
+      <div class="hero-typed-wrap">
+        <span class="prompt">&gt;</span>
+        <span id="typed"></span><span class="caret">▋</span>
+      </div>
+      <p class="hero-desc">
+        Aspiring software engineer and incoming B.Tech student. I build for the web,
+        solve data structure problems, and think a few moves ahead — on the board and in code.
+      </p>
+      <div class="hero-cta">
+        <a href="#building" class="btn btn-primary"><i class="fas fa-terminal"></i> See What I'm Building</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+      <div class="hero-quick-links">
+        <a href="https://github.com/akshayrajin01-ui" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/akshay-raj-16916840b/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.chess.com/member/akshayanalyst" target="_blank" rel="noopener" aria-label="Chess.com"><i class="fas fa-chess-knight"></i></a>
+        <a href="https://www.instagram.com/raj.journal_7/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="portrait-frame">
+        <div class="portrait-glow"></div>
+        <img src="profile.jpg" alt="Akshay Raj" class="portrait-img">
+        <div class="portrait-scan"></div>
+        <div class="portrait-corner tl"></div>
+        <div class="portrait-corner tr"></div>
+        <div class="portrait-corner bl"></div>
+        <div class="portrait-corner br"></div>
+      </div>
+      <div class="floating-tag tag-1"><i class="fas fa-code"></i> C++</div>
+      <div class="floating-tag tag-2"><i class="fas fa-chess"></i> Strategist</div>
+      <div class="floating-tag tag-3"><i class="fas fa-bolt"></i> DSA</div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint">SCROLL <i class="fas fa-arrow-down"></i></a>
+</section>
+
+<!-- ══ ABOUT ══ -->
+<section id="about" class="section">
+  <div class="section-head reveal">
+    <span class="sec-label">01 — About</span>
+    <h2 class="sec-title">The Mindset</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p class="lead">
+        I recently completed Class 12 (CBSE) and I'm an incoming B.Tech student for 2026.
+        Right now, my entire focus is on becoming technically capable before I even step on campus.
+      </p>
+      <p>
+        My core interest is <strong>web development</strong> — building real products people can actually use,
+        not just toy demos. Alongside that, I'm deep into <strong>Data Structures &amp; Algorithms</strong>,
+        sharpening my problem-solving with <strong>C++</strong> and exploring <strong>Python</strong>.
+      </p>
+      <p>
+        I treat learning like chess: study the fundamentals, calculate before moving, and stay patient
+        under pressure. The tagline isn't decoration — it's how I operate.
+      </p>
+      <div class="about-traits">
+        <div class="trait"><span class="trait-k">Code.</span> Build working products, ship clean commits.</div>
+        <div class="trait"><span class="trait-k">Calculate.</span> Think in complexity, decompose every problem.</div>
+        <div class="trait"><span class="trait-k">Compete.</span> Chess on the board, problems on the grind.</div>
+      </div>
+    </div>
+    <div class="about-side reveal">
+      <div class="glass-card">
+        <div class="info-row"><span>Status</span><b>Incoming B.Tech '26</b></div>
+        <div class="info-row"><span>Focus</span><b>Web Development</b></div>
+        <div class="info-row"><span>Interests</span><b>DSA · C++ · Python</b></div>
+        <div class="info-row"><span>Class 12</span><b>Completed (CBSE)</b></div>
+        <div class="info-row"><span>Location</span><b>India</b></div>
+        <div class="info-row"><span>Open To</span><b>Learning · Collab</b></div>
+      </div>
+      <div class="quote-card">
+        <i class="fas fa-quote-left"></i>
+        <p>"Study the fundamentals, calculate before you move, stay patient under pressure."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ EDUCATION ══ -->
+<section id="education" class="section">
+  <div class="section-head reveal">
+    <span class="sec-label">02 — Education</span>
+    <h2 class="sec-title">Academic Path</h2>
+  </div>
+  <div class="edu-timeline">
+    <div class="edu-item reveal">
+      <div class="edu-dot"></div>
+      <div class="edu-card glass-card">
+        <div class="edu-top">
+          <div>
+            <h3>Class 12 — Senior Secondary</h3>
+            <p class="edu-school">Baldev Public School · CBSE</p>
+          </div>
+          <span class="edu-badge">Completed</span>
+        </div>
+        <div class="edu-stats">
+          <div class="edu-stat"><b>82%</b><span>Percentage</span></div>
+          <div class="edu-stat"><b>8.2</b><span>CGPA</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="edu-item reveal">
+      <div class="edu-dot"></div>
+      <div class="edu-card glass-card">
+        <div class="edu-top">
+          <div>
+            <h3>Class 10 — Secondary</h3>
+            <p class="edu-school">Guru Nanak Higher Secondary School · CBSE</p>
+          </div>
+          <span class="edu-badge">Completed</span>
+        </div>
+        <div class="edu-stats">
+          <div class="edu-stat"><b>86%</b><span>Percentage</span></div>
+          <div class="edu-stat"><b>8.6</b><span>CGPA</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SKILLS ══ -->
+<section id="skills" class="section">
+  <div class="section-head reveal">
+    <span class="sec-label">03 — Skills</span>
+    <h2 class="sec-title">Technical Stack</h2>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skills-bars reveal">
+      <h3 class="block-title">Languages &amp; Core</h3>
+      <div class="skill" data-level="68">
+        <div class="skill-top"><span>C++</span><span class="skill-tag">Intermediate</span></div>
+        <div class="skill-track"><div class="skill-fill"></div></div>
+      </div>
+      <div class="skill" data-level="65">
+        <div class="skill-top"><span>Data Structures &amp; Algorithms</span><span class="skill-tag">Intermediate</span></div>
+        <div class="skill-track"><div class="skill-fill"></div></div>
+      </div>
+      <div class="skill" data-level="40">
+        <div class="skill-top"><span>Python</span><span class="skill-tag">Beginner</span></div>
+        <div class="skill-track"><div class="skill-fill"></div></div>
+      </div>
+      <div class="skill" data-level="42">
+        <div class="skill-top"><span>HTML</span><span class="skill-tag">Beginner</span></div>
+        <div class="skill-track"><div class="skill-fill"></div></div>
+      </div>
+      <div class="skill" data-level="38">
+        <div class="skill-top"><span>Node.js</span><span class="skill-tag">Beginner</span></div>
+        <div class="skill-track"><div class="skill-fill"></div></div>
+      </div>
+    </div>
+
+    <div class="skills-tools reveal">
+      <h3 class="block-title">Tools &amp; Environment</h3>
+      <div class="tool-grid">
+        <div class="tool-chip"><i class="fab fa-git-alt"></i> Git</div>
+        <div class="tool-chip"><i class="fab fa-github"></i> GitHub</div>
+        <div class="tool-chip"><i class="fas fa-code"></i> VS Code</div>
+        <div class="tool-chip"><i class="fab fa-ubuntu"></i> Ubuntu Linux</div>
+        <div class="tool-chip"><i class="fab fa-cuttlefish"></i> C++</div>
+        <div class="tool-chip"><i class="fab fa-python"></i> Python</div>
+        <div class="tool-chip"><i class="fab fa-html5"></i> HTML</div>
+        <div class="tool-chip"><i class="fab fa-node-js"></i> Node.js</div>
+      </div>
+
+      <div class="note-card">
+        <h4><i class="fas fa-circle-info"></i> Honest Levels</h4>
+        <p>
+          These bars reflect where I actually am today — not where I want to look.
+          I'm a student building in public, and every level here climbs each month.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CURRENTLY BUILDING ══ -->
+<section id="building" class="section">
+  <div class="section-head reveal">
+    <span class="sec-label">04 — In Progress</span>
+    <h2 class="sec-title">Currently Learning &amp; Building</h2>
+  </div>
+  <div class="build-grid">
+    <article class="build-card glass-card reveal">
+      <div class="build-icon"><i class="fas fa-laptop-code"></i></div>
+      <h3>Web Development Foundations</h3>
+      <p>Learning HTML, CSS and JavaScript by building real interfaces from scratch — focused on layout, responsiveness and clean, readable markup.</p>
+      <div class="build-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      <div class="build-status"><span class="dot-live"></span> In Progress</div>
+    </article>
+
+    <article class="build-card glass-card reveal">
+      <div class="build-icon"><i class="fas fa-diagram-project"></i></div>
+      <h3>DSA Problem Solving</h3>
+      <p>Working through arrays, strings, linked lists and recursion in C++. Every problem solved by hand — understanding the approach before chasing the answer.</p>
+      <div class="build-tags"><span>C++</span><span>Algorithms</span><span>Problem Solving</span></div>
+      <div class="build-status"><span class="dot-live"></span> Active Grind</div>
+    </article>
+
+    <article class="build-card glass-card reveal">
+      <div class="build-icon"><i class="fas fa-server"></i></div>
+      <h3>Backend with Node.js</h3>
+      <p>Exploring how servers, APIs and the request–response cycle work — building small Node.js scripts to understand JavaScript beyond the browser.</p>
+      <div class="build-tags"><span>Node.js</span><span>JavaScript</span><span>APIs</span></div>
+      <div class="build-status"><span class="dot-live"></span> Exploring</div>
+    </article>
+
+    <article class="build-card glass-card reveal">
+      <div class="build-icon"><i class="fab fa-python"></i></div>
+      <h3>Python Fundamentals</h3>
+      <p>Building a foundation in Python — syntax, logic and small automation scripts — as a second language alongside C++ for versatility.</p>
+      <div class="build-tags"><span>Python</span><span>Scripting</span><span>Logic</span></div>
+      <div class="build-status"><span class="dot-live"></span> Learning</div>
+    </article>
+
+    <article class="build-card glass-card reveal">
+      <div class="build-icon"><i class="fab fa-git-alt"></i></div>
+      <h3>Developer Workflow</h3>
+      <p>Getting fluent with Git, GitHub and the Linux terminal — version control, clean commits and a reproducible dev environment on Ubuntu.</p>
+      <div class="build-tags"><span>Git</span><span>GitHub</span><span>Linux</span></div>
+      <div class="build-status"><span class="dot-live"></span> Daily Use</div>
+    </article>
+
+    <article class="build-card glass-card reveal">
+      <div class="build-icon"><i class="fas fa-chess-knight"></i></div>
+      <h3>Chess &amp; Calculation</h3>
+      <p>Sharpening tactics and calculation on Chess.com — training the same patience, pattern recognition and forward-thinking I apply to code.</p>
+      <div class="build-tags"><span>Strategy</span><span>Tactics</span><span>Focus</span></div>
+      <div class="build-status"><span class="dot-live"></span> Ongoing</div>
+    </article>
+  </div>
+</section>
+
+<!-- ══ PROFILES ══ -->
+<section id="profiles" class="section">
+  <div class="section-head reveal">
+    <span class="sec-label">05 — Profiles</span>
+    <h2 class="sec-title">Find Me Online</h2>
+  </div>
+  <div class="profiles-grid">
+    <a href="https://github.com/akshayrajin01-ui" target="_blank" rel="noopener" class="profile-card glass-card reveal">
+      <i class="fab fa-github"></i>
+      <div><b>GitHub</b><span>@akshayrajin01-ui</span></div>
+      <i class="fas fa-arrow-up-right-from-square go"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/akshay-raj-16916840b/" target="_blank" rel="noopener" class="profile-card glass-card reveal">
+      <i class="fab fa-linkedin-in"></i>
+      <div><b>LinkedIn</b><span>Akshay Raj</span></div>
+      <i class="fas fa-arrow-up-right-from-square go"></i>
+    </a>
+    <a href="https://www.chess.com/member/akshayanalyst" target="_blank" rel="noopener" class="profile-card glass-card reveal">
+      <i class="fas fa-chess-knight"></i>
+      <div><b>Chess.com</b><span>@akshayanalyst</span></div>
+      <i class="fas fa-arrow-up-right-from-square go"></i>
+    </a>
+    <a href="https://www.instagram.com/raj.journal_7/" target="_blank" rel="noopener" class="profile-card glass-card reveal">
+      <i class="fab fa-instagram"></i>
+      <div><b>Instagram</b><span>@raj.journal_7</span></div>
+      <i class="fas fa-arrow-up-right-from-square go"></i>
+    </a>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact" class="section">
+  <div class="section-head reveal">
+    <span class="sec-label">06 — Contact</span>
+    <h2 class="sec-title">Let's Connect</h2>
+  </div>
+  <div class="contact-wrap">
+    <div class="contact-left reveal">
+      <p class="lead">
+        Open to collaboration, study groups, project ideas and good conversation about code or chess.
+        Cold messages are welcome — I read every one.
+      </p>
+      <a href="mailto:akshay.raj.in01@gmail.com" class="email-big">
+        <i class="fas fa-envelope"></i> akshay.raj.in01@gmail.com
+      </a>
+      <div class="contact-socials">
+        <a href="https://github.com/akshayrajin01-ui" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/akshay-raj-16916840b/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.chess.com/member/akshayanalyst" target="_blank" rel="noopener" aria-label="Chess.com"><i class="fas fa-chess-knight"></i></a>
+        <a href="https://www.instagram.com/raj.journal_7/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <form class="contact-form glass-card reveal" id="contactForm">
+      <div class="field">
+        <label for="cname">Name</label>
+        <input id="cname" type="text" placeholder="Your name" required>
+      </div>
+      <div class="field">
+        <label for="cemail">Email</label>
+        <input id="cemail" type="email" placeholder="you@email.com" required>
+      </div>
+      <div class="field">
+        <label for="cmsg">Message</label>
+        <textarea id="cmsg" rows="4" placeholder="What's on your mind?" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary full"><i class="fas fa-paper-plane"></i> Send via Email</button>
+      <p class="form-hint" id="formHint">Opens your mail app — no data is stored.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">AKSHAY RAJ <span>// Code. Calculate. Compete.</span></div>
+    <p class="footer-meta">Built &amp; designed by Akshay Raj · <span id="year"></span></p>
+  </div>
+  <p class="footer-egg">Psst — try the <kbd>↑ ↑ ↓ ↓ ← → ← → B A</kbd> code, or type <kbd>chess</kbd></p>
+</footer>
+
+<!-- ══ CHESS EASTER EGG ══ -->
+<div id="chessEgg" class="chess-egg">
+  <div class="chess-egg-inner">
+    <button class="egg-close" id="eggClose" aria-label="Close">&times;</button>
+    <div class="egg-knight"><i class="fas fa-chess-knight"></i></div>
+    <h3>Checkmate. You found it.</h3>
+    <p>"Every chess master was once a beginner." — Irving Chernev</p>
+    <div id="chessBoard" class="mini-board"></div>
+    <a href="https://www.chess.com/member/akshayanalyst" target="_blank" rel="noopener" class="btn btn-primary">Play me on Chess.com <i class="fas fa-arrow-right"></i></a>
+  </div>
+</div>
+
+<button id="toTop" class="to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+<script src="app.js"></script>
+</body>
+</html>
